@@ -1,0 +1,11 @@
+{
+  "app_title": "Premium Pomodoro",
+  "onboarding_simulation": "Analyzing Your Profile...",
+  "onboarding_q1": "Why are you studying?",
+  "onboarding_q2": "What is your target profession?",
+  "timer_focus": "Focus Session",
+  "timer_short_break": "Short Break",
+  "timer_long_break": "Long Break",
+  "premium_upgrade": "Upgrade to Premium",
+  "stats_daily_mood": "Daily Mood Tracker"
+}
